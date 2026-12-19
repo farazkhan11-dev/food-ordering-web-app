@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { useCart } from '../context/CartContext';
 
 
-const DELIVERY_FEE = 2.99;
+const DELIVERY_FEE = 250;
 
 
 const paymentMethods = [
@@ -14,11 +14,11 @@ const paymentMethods = [
 
 // List of form fields for delivery information
 const formFields = [
-  { name: 'name', label: 'Full Name', placeholder: 'John Doe', colSpan: false },
-  { name: 'email', label: 'Email Address', placeholder: 'john@example.com', colSpan: false },
-  { name: 'phone', label: 'Phone Number', placeholder: '+1 234 567 8900', colSpan: false },
+  { name: 'name', label: 'Full Name', placeholder: 'user name', colSpan: false },
+  { name: 'email', label: 'Email Address', placeholder: '@example.com', colSpan: false },
+  { name: 'phone', label: 'Phone Number', placeholder: '+92 34 567 8900', colSpan: false },
   { name: 'address', label: 'Street Address', placeholder: '123 Main Street', colSpan: true },
-  { name: 'city', label: 'City', placeholder: 'New York', colSpan: false },
+  { name: 'city', label: 'City', placeholder: 'Lahore', colSpan: false },
   { name: 'zip', label: 'ZIP Code', placeholder: '10001', colSpan: false },
 ];
 
@@ -293,7 +293,7 @@ export default function Checkout() {
                     {item.name} × {item.quantity}
                   </span>
                   <span className="font-semibold">
-                    ${(item.price * item.quantity).toFixed(2)}
+                    Rs {(item.price * item.quantity).toFixed(2)}
                   </span>
                 </div>
               ))}
@@ -303,19 +303,19 @@ export default function Checkout() {
             <div className="border-t pt-4 space-y-2 text-sm text-gray-600">
               <div className="flex justify-between">
                 <span>Subtotal</span>
-                <span>${totalPrice.toFixed(2)}</span>
+                <span>Rs {totalPrice.toFixed(2)}</span>
               </div>
               <div className="flex justify-between">
                 <span>Delivery</span>
-                <span>${DELIVERY_FEE.toFixed(2)}</span>
+                <span>Rs {DELIVERY_FEE.toFixed(2)}</span>
               </div>
               <div className="flex justify-between">
                 <span>Tax</span>
-                <span>${tax.toFixed(2)}</span>
+                <span>Rs {tax.toFixed(2)}</span>
               </div>
               <div className="flex justify-between font-bold text-[#1a1a2e] text-base pt-2 border-t">
                 <span>Total</span>
-                <span className="text-[#FF4F1A]">${grandTotal.toFixed(2)}</span>
+                <span className="text-[#FF4F1A]">Rs {grandTotal.toFixed(2)}</span>
               </div>
             </div>
 

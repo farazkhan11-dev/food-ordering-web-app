@@ -16,21 +16,21 @@ export default function RestaurantDetails() {
 
   const { toggleWishlist, isWishlisted } = useWishlist();
 
-  // Get unique categories from menu and add 'All' at the start
+  
   const menuCategories = ['All', ...new Set(menu.map((item) => item.category))];
 
   const [activeCategory, setActiveCategory] = useState('All');
   const [userRating, setUserRating] = useState(0);
   const [ratingSubmitted, setRatingSubmitted] = useState(false);
 
-  // When user clicks a star rating
+  
   const handleRate = (star) => {
     setUserRating(star);
     setRatingSubmitted(true);
     toast.success(`⭐ You rated ${restaurant.name} ${star} stars!`);
   };
 
-  // When user clicks wishlist button
+  
   const handleWishlist = () => {
     const action = toggleWishlist(restaurant);
     if (action === 'added') {

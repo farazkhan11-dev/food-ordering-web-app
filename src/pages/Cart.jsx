@@ -106,19 +106,19 @@ export default function Cart() {
             <div className="space-y-3 text-sm text-gray-600">
               <div className="flex justify-between">
                 <span>Subtotal</span>
-                <span className="font-semibold">${totalPrice.toFixed(2)}</span>
+                <span className="font-semibold">Rs {totalPrice.toFixed(2)}</span>
               </div>
               <div className="flex justify-between">
                 <span>Delivery Fee</span>
-                <span className="font-semibold">${DELIVERY_FEE.toFixed(2)}</span>
+                <span className="font-semibold">Rs {DELIVERY_FEE.toFixed(2)}</span>
               </div>
               <div className="flex justify-between">
                 <span>Tax (8%)</span>
-                <span className="font-semibold">${tax.toFixed(2)}</span>
+                <span className="font-semibold">Rs {tax.toFixed(2)}</span>
               </div>
               <div className="border-t pt-3 flex justify-between text-[#1a1a2e] font-bold text-base">
                 <span>Total</span>
-                <span className="text-[#FF4F1A]">${grandTotal.toFixed(2)}</span>
+                <span className="text-[#FF4F1A]">Rs {grandTotal.toFixed(2)}</span>
               </div>
             </div>
 

@@ -75,8 +75,8 @@ export default function Footer() {
           </h4>
 
           <ul className="space-y-2 text-sm text-gray-400">
-            <li>📧 farazkhan3456@gmail.com</li>
-            <li>📞 +1 (800) 123-4567</li>
+            <li>📧 foodiehub@gmail.com</li>
+            <li>📞 +92 0323-4567</li>
             <li>📍 123 Food Street, Flavour City</li>
           </ul>
         </div>
@@ -85,7 +85,7 @@ export default function Footer() {
 
       {/* Bottom */}
       <div className="max-w-7xl mx-auto px-4 mt-10 pt-6 border-t border-gray-700 text-center text-xs text-gray-500">
-        © {new Date().getFullYear()} FeastRush. Built by FarazAhmad
+        © {new Date().getFullYear()} FoodieHub. Built by FarazAhmad
       </div>
 
     </footer>

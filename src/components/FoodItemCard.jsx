@@ -82,7 +82,7 @@ export default function FoodItemCard({ item }) {
         />
         
         <span className="absolute bottom-2 right-2 bg-white text-[#FF4F1A] font-bold text-sm px-3 py-0.5 rounded-full shadow">
-          ${price.toFixed(2)}
+          Rs {price.toFixed(2)}
         </span>
       </div>
 
